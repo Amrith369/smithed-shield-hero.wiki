@@ -7,6 +7,6 @@ This pack adds the Legendary Shield from the anime into your Minecraft world. Gi
 
 ***
 ### Learn More:
-Weapons
+[Weapons](https://github.com/Amrith369/shield-hero-datapack/wiki/Weapons)
 
 Upgrading
