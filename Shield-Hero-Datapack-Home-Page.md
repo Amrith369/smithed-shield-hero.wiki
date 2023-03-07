@@ -9,4 +9,4 @@ This pack adds the Legendary Shield from the anime into your Minecraft world. Gi
 ### Learn More:
 [Weapons](https://github.com/Amrith369/smithed-shield-hero/wiki/Weapons)
 
-Upgrading
+[Upgrading](https://github.com/Amrith369/smithed-shield-hero/wiki/Upgrading)
