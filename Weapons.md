@@ -1,4 +1,4 @@
-Certain Shields from the anime can be unlocked by using `/trigger amr.shield.absorb` once certain materials have been acquired.
+Certain Shields from the anime can be unlocked by using `/trigger amr.shield.absorb` or `/trigger amr.shield.weapon.copy` once certain materials have been acquired.
 ***
 ### List Of Shields:
 ***
@@ -25,5 +25,7 @@ Magic Whale Core Shield
 Soul Eater Shield
 
 Wooden Shield
+
+Siderite Shield
 
 Shield Of Wrath
